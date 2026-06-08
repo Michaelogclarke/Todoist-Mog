@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Todoist Mog",
+    "slug": "todoist-mog",
+    "scheme": "todoistmog",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
